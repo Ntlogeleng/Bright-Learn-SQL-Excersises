@@ -22,4 +22,10 @@ CASE Statements
 
 UNION and UNION ALL
 
+NULL Functions
+
+Date Functions
+
 These commands provide an important foundation for data analysis because they allow an analyst to retrieve specific information, remove duplicate results, filter records and summarise data.
+
+## Tools and Technologies: Data Bricks
